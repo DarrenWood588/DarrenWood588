@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm DarrenWood588 🎨
 
-<!--
-**DarrenWood588/DarrenWood588** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lifelong learner. Researcher.
 
-Here are some ideas to get you started:
+Hey folks, I'm a technical writer. Conversational Czech. Working mostly in OCaml. Enjoys traveling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Into street photography. Always up for a good book recommendation.
+
+**Things I'm into:** automation, testing and developer tooling
+
+**Random fact:** I still keep a TODO.txt.
+
+**Who am I:** Researcher · Ruby.
+
+**Daily drivers:** `Go & PostgreSQL` · `JavaScript` · `Elixir` · `C & Linux` · `Python & pandas`
